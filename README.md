@@ -31,6 +31,7 @@ cp .env.example .env
 ```
 Open the `.env` file and add your API key:
 - If using OpenAI: `OPENAI_API_KEY=your_openai_key_here`
+- If using GitHub Models: `GITHUB_TOKEN=your_github_token_here`
 
 ### 4. Running the App
 Start the CLI agent by running:
