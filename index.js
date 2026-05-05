@@ -1,7 +1,5 @@
 import "dotenv/config";
-import axios from "axios";
 import { OpenAI } from "openai";
-import { exec } from "child_process";
 import * as fs from "fs";
 import * as readline from "readline/promises";
 import chalk from "chalk";
